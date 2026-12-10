@@ -7,6 +7,8 @@ const posts = [
     title: "Are Developers Still Coding? Inside the Rise of AI-Assisted Development",
     excerpt: 
       "Software development is changing fast.",
+    tag: "AI",
+    tagColor: "#38bdf8",
     date: "April 2026",
     readTime: "5 min read",
     slug: "cra-to-nextjs",
@@ -18,7 +20,7 @@ const posts = [
       "In the past, AI tools responded to prompts. You asked a question, and they answered. Now, AI is starting to act.",
     tag: "Backend",
     tagColor: "#34d399",
-    date: "March 2025",
+    date: "March 2026",
     readTime: "8 min read",
     slug: "scalable-rest-apis",
     featured: true,
