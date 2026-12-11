@@ -43,7 +43,6 @@ const projects = [
     color: "#f472b6",
     emoji: "🏡",
     live: "https://assiniboinecreative.media/student/wid/2024/adeneyeo/om_realestate_oa/",
-    github: "https://github.com/yourname/project",
     featured: true,
   },
   {
