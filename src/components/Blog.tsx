@@ -18,7 +18,7 @@ const posts = [
     title: "AI That Doesn’t Just Answer — It Acts: Understanding Agentic AI",
     excerpt:
       "In the past, AI tools responded to prompts. You asked a question, and they answered. Now, AI is starting to act.",
-    tag: "Backend",
+    tag: "AI",
     tagColor: "#34d399",
     date: "March 2026",
     readTime: "8 min read",
